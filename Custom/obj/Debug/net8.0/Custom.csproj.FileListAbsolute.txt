@@ -1,0 +1,14 @@
+C:\Users\Murad\source\repos\Custom\Custom\bin\Debug\net8.0\Custom.exe
+C:\Users\Murad\source\repos\Custom\Custom\bin\Debug\net8.0\Custom.deps.json
+C:\Users\Murad\source\repos\Custom\Custom\bin\Debug\net8.0\Custom.runtimeconfig.json
+C:\Users\Murad\source\repos\Custom\Custom\bin\Debug\net8.0\Custom.dll
+C:\Users\Murad\source\repos\Custom\Custom\bin\Debug\net8.0\Custom.pdb
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\Custom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\Custom.AssemblyInfoInputs.cache
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\Custom.AssemblyInfo.cs
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\Custom.csproj.CoreCompileInputs.cache
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\Custom.dll
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\refint\Custom.dll
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\Custom.pdb
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\Custom.genruntimeconfig.cache
+C:\Users\Murad\source\repos\Custom\Custom\obj\Debug\net8.0\ref\Custom.dll
